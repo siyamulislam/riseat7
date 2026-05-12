@@ -4,6 +4,7 @@ import Footer from "./components/Footer";
 import AgencySlider from "./components/AgencySlider";
 import DemandSection from "./components/DemandSection";
 import FeaturedWork from "./components/FeaturedWork";
+import ServicesSection from "./components/ServicesSection";
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
       <AgencySlider />
       <DemandSection />
       <FeaturedWork />
+       <ServicesSection />
       <Footer />
     </main>
   );
