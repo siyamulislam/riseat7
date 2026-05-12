@@ -3,6 +3,7 @@ import Banner from "./components/Banner";
 import Footer from "./components/Footer";
 import AgencySlider from "./components/AgencySlider";
 import DemandSection from "./components/DemandSection";
+import FeaturedWork from "./components/FeaturedWork";
 
 function App() {
   return (
@@ -12,7 +13,7 @@ function App() {
       <Banner />
       <AgencySlider />
       <DemandSection />
-      
+      <FeaturedWork />
       <Footer />
     </main>
   );
