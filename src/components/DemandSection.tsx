@@ -101,7 +101,7 @@ const DemandSection: React.FC = () => {
           </div>
 
           {/* Headline & Desktop Buttons */}
-          <div className="w-full grid max-w-[24rem] md:max-w-[40rem] xl:max-w-3xl 2xl:max-w-[46rem] 3xl:max-w-[56rem] 4xl:max-w-5xl gap-y-6 md:gap-y-10 js-demand-heading">
+          <div className="w-full grid max-w-[24rem] md:max-w-160 xl:max-w-3xl 2xl:max-w-184 3xl:max-w-[56rem] 4xl:max-w-5xl gap-y-6 md:gap-y-10 js-demand-heading">
 
             <h2 className="inline-flex flex-wrap text-balance relative flex flex-col text-left justify-start text-grey-900 text-[40px] md:text-5xl/none lg:text-6xl/none xl:text-[80px] 3xl:text-7.5xl/0.9 4xl:text-[100px] font-sans-primary font-medium tracking-tight leading-[0.9] lg:leading-[0.9]">
               <div className="flex flex-wrap relative text-left justify-start items-center">

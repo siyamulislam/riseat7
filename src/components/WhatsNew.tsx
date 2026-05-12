@@ -241,8 +241,8 @@ const WhatsNew: React.FC = () => {
                   </div>
                 </div>
 
-                <div className="inline shrink-0 flex relative overflow-hidden bg-black/5 mr-2 js-image-wrapper rounded-[15%] h-14 md:h-16 lg:h-24">
-                  <div className="w-full h-full relative js-image min-w-[90px]">
+                <div className="inline shrink-0 relative overflow-hidden bg-black/5 mr-2 js-image-wrapper rounded-[15%] h-14 md:h-16 lg:h-24">
+                  <div className="w-full h-full relative js-image min-w-22.5">
                     <img 
                       src={titleThumb} 
                       alt="Thumbnail" 
@@ -276,7 +276,7 @@ const WhatsNew: React.FC = () => {
         {/* Carousel / Grid Area */}
         <div className="w-full lg:px-7 mt-8 overflow-hidden">
           
-          <div className="w-full relative px-4 lg:px-0 [&_.swiper-pagination-progressbar]:!top-auto [&_.swiper-pagination-progressbar]:!-bottom-2 [&_.swiper-pagination-progressbar]:!h-1 [&_.swiper-pagination-progressbar]:!bg-grey-200 [&_.swiper-pagination-progressbar-fill]:!bg-grey-900 lg:[&_.swiper-pagination-progressbar]:!hidden pb-8">
+          <div className="w-full relative px-4 lg:px-0 [&_.swiper-pagination-progressbar]:top-auto! [&_.swiper-pagination-progressbar]:-bottom-2! [&_.swiper-pagination-progressbar]:h-1! [&_.swiper-pagination-progressbar]:bg-grey-200! [&_.swiper-pagination-progressbar-fill]:bg-grey-900! lg:[&_.swiper-pagination-progressbar]:hidden! pb-8">
             <Swiper
               modules={[Pagination]}
               slidesPerView={1.05}
@@ -295,10 +295,10 @@ const WhatsNew: React.FC = () => {
               pagination={{
                 type: 'progressbar',
               }}
-              className="w-full !overflow-visible"
+              className="w-full overflow-visible!"
             >
               {ARTICLES.map((article) => (
-                <SwiperSlide key={article.id} className="!flex !h-auto">
+                <SwiperSlide key={article.id} className="flex! h-auto!">
                   <ArticleCard article={article} />
                 </SwiperSlide>
               ))}

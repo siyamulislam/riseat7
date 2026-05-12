@@ -8,6 +8,7 @@ import ServicesSection from "./components/ServicesSection";
 import ChasingConsumers from "./components/ChasingConsumers";
 import LegacySection from "./components/LegacySection";
 import WhatsNew from "./components/WhatsNew";
+import CallToAction from "./components/CallToAction";
 
 function App() {
   return (
@@ -21,7 +22,7 @@ function App() {
       <ChasingConsumers />
       <LegacySection />
       <WhatsNew />
-      {/* <CallToAction />  */}
+      <CallToAction /> 
       <Footer />
     </main>
   );

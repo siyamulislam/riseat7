@@ -79,12 +79,12 @@ const Header: React.FC = () => {
     <>
       {/* Full-screen Dark Overlay - Moved here to cover whole website */}
       <div
-        className={`fixed inset-0 w-screen h-screen bg-black/40 backdrop-blur-md pointer-events-none transition-opacity duration-300 ease-in-out z-[80] ${showOverlay ? 'opacity-100' : 'opacity-0'
+        className={`fixed inset-0 w-screen h-screen bg-black/40 backdrop-blur-md pointer-events-none transition-opacity duration-300 ease-in-out z-80 ${showOverlay ? 'opacity-100' : 'opacity-0'
           }`}
       />
 
       <header
-        className={`fixed top-0 left-0 w-full z-[90] transition-transform duration-500  ${hideHeader ? '-translate-y-full' : 'translate-y-0'
+        className={`fixed top-0 left-0 w-full z-90 transition-transform duration-500  ${hideHeader ? '-translate-y-full' : 'translate-y-0'
           }`}
       >
         {/* Announcement Bar */}
