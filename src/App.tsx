@@ -2,6 +2,7 @@ import Header from "./components/Header";
 import Banner from "./components/Banner";
 import Footer from "./components/Footer";
 import AgencySlider from "./components/AgencySlider";
+import DemandSection from "./components/DemandSection";
 
 function App() {
   return (
@@ -10,6 +11,8 @@ function App() {
       <Header />
       <Banner />
       <AgencySlider />
+      <DemandSection />
+      
       <Footer />
     </main>
   );
