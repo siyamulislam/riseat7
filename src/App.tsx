@@ -6,6 +6,7 @@ import DemandSection from "./components/DemandSection";
 import FeaturedWork from "./components/FeaturedWork";
 import ServicesSection from "./components/ServicesSection";
 import ChasingConsumers from "./components/ChasingConsumers";
+import LegacySection from "./components/LegacySection";
 
 function App() {
   return (
@@ -17,7 +18,7 @@ function App() {
       <FeaturedWork />
       <ServicesSection />
       <ChasingConsumers />
-
+      <LegacySection /> 
       <Footer />
     </main>
   );
