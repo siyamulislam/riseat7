@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+  --mask-colour: #0a0a0a;
+  --mint: #bbf7d0;
+  --grey-900: #111111;
+  --grey-300: #d1d5db;
+}
+
+body {
+  margin: 0;
+  font-family: 'Work Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #0a0a0a;
+  color: white;
+  overflow-x: hidden;
+}
+
+.hide-cursor {
+  cursor: none !important;
+}
+
+@theme {
+  --color-mint: #bbf7d0;
+  --color-grey-900: #111111;
+  --color-grey-300: #d1d5db;
+  --font-sans-primary: 'Work Sans', sans-serif;
+  --font-sans: 'Work Sans', sans-serif;
+}
+
+/* Custom Utilities */
+.h-svh {
+  height: 100svh;
+}
+
+.tracking-tightish {
+  letter-spacing: -0.015em;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 40s linear infinite;
+}
+
+.circle-mask {
+  clip-path: circle(0% at center);
+  transition: clip-path 0.8s cubic-bezier(0.85, 0, 0.15, 1);
+}
+
+.circle-mask-container.is-active .circle-mask,
+.circle-mask-container:hover .circle-mask,
+.group:hover .circle-mask {
+  clip-path: circle(150% at center);
+}
